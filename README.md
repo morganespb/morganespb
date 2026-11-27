@@ -1,5 +1,4 @@
-<img src="neon-banner.svg" alt="Morgane SP – Full Stack Engineer" width="100%">
-
+<img src="banner.png" alt="Morgane SP — Full Stack Engineer" width="100%">
 
 <h3 align="center">Hi 👋</h3>
 
