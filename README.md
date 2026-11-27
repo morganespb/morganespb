@@ -1,36 +1,22 @@
 <img src="banner.png" alt="Morgane SP — Full Stack Engineer" width="100%">
 
-<h3 align="center">Hi 👋</h3>
+Hi 👋 I'm Morgane, a full-stack & creative developer finishing **42 Paris** (Jan 2027).
+I build web apps, LLM tooling and real-time 3D, with clean, playful interfaces.
+Before code, I ran 60+ company retreats a year for a Y Combinator startup and co-managed a 20-person team in Costa Rica 🌴
 
-<p align="center">
-Student @42 Paris, building LLM tooling, concurrent backends and clean, playful interfaces.<br>
-Before code, I ran events for a Y Combinator startup and led a 20-person team in Costa Rica 🌴
-</p>
-
----
+🟢 **Open to work**: junior full-stack, creative developer or technical project manager roles · Paris, remote or Tel Aviv
 
 ### 🕹️ Currently building
-- **[Call Me Maybe](https://github.com/morganespb/call_me_maybe)** — constrained decoding that forces an LLM to output valid function calls
-- **RAG against the machine** — Q&A over the vLLM codebase with retrieval-augmented generation
-- **TAP** — a multiplayer text-adventure server in Go, built with my team
+- **Transcendence**: a web app that finds, monitors and erases your digital footprint through GDPR requests. I lead the front-end design and the AI features (React, TypeScript, FastAPI, PostgreSQL, Docker)
+
+### ✨ Recent work
+- [Call Me Maybe](https://github.com/morganespb/call_me_maybe): constrained decoding that forces an LLM to output valid function calls
+- **RAG against the machine**: Q&A over the vLLM codebase with retrieval-augmented generation
+- **TAP**: a multiplayer text-adventure server in Go, built with my team
+- [Resonant Dust](https://morganespb.github.io/resonant-dust/) & [Clouds](https://morganespb.github.io/clouds_gpu/): GPU particle art in three.js
 
 ### 🧰 Stack
-`Python` `JavaScript` `Go` `C` `C++` `Rust` `SQL` `Docker` `Linux`
+`Python` `TypeScript` `JavaScript` `React` `FastAPI` `PostgreSQL` `Go` `C` `Docker` `Linux` `three.js`
 
 ### 📫 Find me
-[LinkedIn](https://www.linkedin.com/in/morgane-simon-03832b162) · 
-
-<!--
-**morganespb/morganespb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://morganespb.github.io) · [LinkedIn](https://www.linkedin.com/in/morgane-simon-03832b162) · [morganespb@icloud.com](mailto:morganespb@icloud.com)
